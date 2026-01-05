@@ -43,17 +43,11 @@ function EkycDialog(props: EkycDIalogProps) {
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogContent className="sm:max-w-[425px]">
         <DialogHeader>
-          <DialogTitle>Ekyc Verify</DialogTitle>
-          <DialogDescription>Verify here</DialogDescription>
+          <DialogTitle>EKYC Verify {moduleType}</DialogTitle>
         </DialogHeader>
         <div className="grid gap-4">
           <EkycSDK config={config} />
         </div>
-        <DialogFooter>
-          <DialogClose asChild>
-            <Button variant="outline">Cancel</Button>
-          </DialogClose>
-        </DialogFooter>
       </DialogContent>
     </Dialog>
   );
